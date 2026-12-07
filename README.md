@@ -36,6 +36,25 @@ Repo2Folio analyzes a GitHub developer's repositories and activity, uses Google 
 5. **Edit & save** — fine-tune the copy in the Studio, then save the portfolio to your account.
 6. **Export** — download the portfolio as a standalone HTML file and host it anywhere.
 
+## ✨ Team Members:
+1. Mostafa Rady Ahmed Mohammed
+2. Khaled Hany Fawzy Mohamed
+3. Ganna Tamer Mohamed Reda
+4. sondos sameh ibrahim andeel
+5. Mohammed Hossam Mohammed Soliman
+
+
+## ⁠Roles & Responsibilities
+1. Mostafa Rady Ahmed Mohammed: Backend_Auth_Integration
+2. Khaled Hany Fawzy Mohamed: GitHub_AI_Backend
+3. Ganna Tamer Mohamed Reda: Frontend_Core
+4. sondos sameh ibrahim andeel: Frontend_UI
+5. Mohammed Hossam Mohammed Soliman: Portfolio Templates
+
+## Instructor: Omar Mosleh
+
+
+
 ## 🛠 Tech stack
 
 | Layer | Technologies |
