@@ -234,3 +234,4 @@ All endpoints return JSON. Authenticated routes expect a bearer token issued by 
 ## 📄 License
 
 No license has been chosen yet — add a `LICENSE` file (e.g. MIT) before publishing the repository.
+
